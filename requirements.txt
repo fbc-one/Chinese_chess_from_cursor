@@ -1,0 +1,26 @@
+# 中国象棋游戏依赖
+# Chinese Chess Game Dependencies
+
+# 本游戏使用Python标准库，无需额外安装第三方包
+# This game uses Python standard library, no additional packages required
+
+# 必需：
+# Required:
+# - Python 3.6 或更高版本
+# - Python 3.6 or higher
+# - Tkinter（通常随Python自带）
+# - Tkinter (usually comes with Python)
+
+# 如果您的Python没有Tkinter，可以安装：
+# If your Python doesn't have Tkinter, you can install it:
+
+# Ubuntu/Debian:
+# sudo apt-get install python3-tk
+
+# macOS (with Homebrew):
+# brew install python-tk
+
+# Windows:
+# 通常已包含，如果缺失，请重新安装Python并勾选Tkinter选项
+# Usually included, if missing, reinstall Python and check Tkinter option
+
